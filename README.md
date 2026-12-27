@@ -1,15 +1,30 @@
-# 💫 About Me:
-🔭 I’m currently working on trendAI<br><br>👨‍💻 All of my projects are available at https://medine1729.github.io/MyPortfolio/#about<br><br>📝 I regularly write articles on https://medium.com/@medinekaynak<br><br>📫 How to reach me medinekaynak2906@gmail.com<br>
+# Medine Kaynak
 
+**AI, machine learning and data science.** Computer engineering student at Muğla Sıtkı Koçman University. I build working products from AI and data: retrieval systems, AI agents, data mining studies and on-chain apps.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/medinekaynak2906/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@https://medium.com/@medinekaynak) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:medinekaynak2906@gmail.com) 
+[Portfolio](https://maybeno.me) · [LinkedIn](https://www.linkedin.com/in/medine-kaynak-b93b58291) · [Medium](https://medinekaynak.medium.com/)
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=medine1729&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=medine1729&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=medine1729&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### Selected work
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p>
+<a href="https://github.com/u230709007/github-popularity-prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-popularity-prediction-dark.svg"><img src="assets/github-popularity-prediction-light.svg" alt="GitHub popularity prediction: Data mining study of 6,933 repositories: can presentation predict popularity?" width="410"></picture></a>
+<a href="https://github.com/u230709007/foundry-local-rag-intern"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/foundry-local-rag-intern-dark.svg"><img src="assets/foundry-local-rag-intern-light.svg" alt="Foundry Local RAG: Offline document Q&amp;A assistant that says &quot;I don&#x27;t know&quot; when the answer is missing." width="410"></picture></a>
+<a href="https://github.com/u230709007/scrolla"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/scrolla-dark.svg"><img src="assets/scrolla-light.svg" alt="Scrolla: Short-video feed for tokens where a double-tap is an on-chain buy." width="410"></picture></a>
+<a href="https://github.com/u230709007/monad8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/monad8-dark.svg"><img src="assets/monad8-light.svg" alt="Monalyst: Payout contract, SDK and reference app for paying AI-evaluation work." width="410"></picture></a>
+</p>
+
+### Team projects
+
+<p>
+<a href="https://github.com/ArfDAO/DegenSlide"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/degenslide-dark.svg"><img src="assets/degenslide-light.svg" alt="DegenSlide: Swipe-based copy trading driven by live trades on Monad mainnet." width="410"></picture></a>
+<a href="https://github.com/lifesycle-live/lifesycle-live"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lifesycle-live-dark.svg"><img src="assets/lifesycle-live-light.svg" alt="Lifesycle Live: Live-streaming studio for estate agents that turns viewer comments into leads." width="410"></picture></a>
+</p>
+
+### Recently active
+<!-- RECENT_REPOS:START -->
+- [github-popularity-prediction](https://github.com/u230709007/github-popularity-prediction) (*Dec 26, 2026*)
+- [monad8](https://github.com/u230709007/monad8) (*Dec 19, 2026*)
+- [monad7](https://github.com/u230709007/monad7) (*Dec 19, 2026*)
+- [near](https://github.com/u230709007/near) (*Nov 7, 2026*)
+- [maybeno-agent](https://github.com/u230709007/maybeno-agent) (*Oct 29, 2026*)
+<!-- RECENT_REPOS:END -->
