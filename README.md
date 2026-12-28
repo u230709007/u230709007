@@ -31,9 +31,9 @@ I'm a computer engineering student at Muğla Sıtkı Koçman University, working
 
 ### Recently active
 <!-- RECENT_REPOS:START -->
+- [prompt-habits](https://github.com/u230709007/prompt-habits) (*Dec 28, 2026*)
 - [github-popularity-prediction](https://github.com/u230709007/github-popularity-prediction) (*Dec 26, 2026*)
 - [monad8](https://github.com/u230709007/monad8) (*Dec 19, 2026*)
 - [monad7](https://github.com/u230709007/monad7) (*Dec 19, 2026*)
 - [near](https://github.com/u230709007/near) (*Nov 7, 2026*)
-- [maybeno-agent](https://github.com/u230709007/maybeno-agent) (*Oct 29, 2026*)
 <!-- RECENT_REPOS:END -->
