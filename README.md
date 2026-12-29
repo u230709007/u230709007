@@ -1,7 +1,9 @@
 <p>
 <picture>
-<source media="(max-width: 767px)" srcset="assets/hero-mobile.svg">
-<img src="assets/hero.svg" alt="Medine Kaynak. What do you build? I build AI and data software that runs. A study of 6,933 GitHub repositories. A document assistant that works offline. Agents that buy work only when it's cheaper." width="100%">
+<source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/terminal-mobile-dark.svg">
+<source media="(max-width: 767px)" srcset="assets/terminal-mobile-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+<img src="assets/terminal-light.svg" alt="Medine Kaynak, shown as a terminal profile: a portrait drawn in characters, then role, languages, projects, contact and GitHub stats. The projects and links are also listed below." width="100%">
 </picture>
 </p>
 
