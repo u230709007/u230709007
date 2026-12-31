@@ -33,7 +33,7 @@ I'm a computer engineering student at Muğla Sıtkı Koçman University, working
 
 ### Recently active
 <!-- RECENT_REPOS:START -->
-- [prompt-habits](https://github.com/u230709007/prompt-habits) (*Dec 30, 2026*)
+- [prompt-habits](https://github.com/u230709007/prompt-habits) (*Dec 31, 2026*)
 - [github-popularity-prediction](https://github.com/u230709007/github-popularity-prediction) (*Dec 26, 2026*)
 - [monad8](https://github.com/u230709007/monad8) (*Dec 19, 2026*)
 - [monad7](https://github.com/u230709007/monad7) (*Dec 19, 2026*)
