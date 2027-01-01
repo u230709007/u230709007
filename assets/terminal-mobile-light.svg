@@ -70,5 +70,5 @@
 <text class="l" style="animation-delay:1.65s" x="20" y="1120.0" font-size="17.4" xml:space="preserve"><tspan class="h">GitHub Stats </tspan><tspan class="d">───────────────────────────</tspan></text>
 <text class="l" style="animation-delay:1.70s" x="20" y="1143.6" font-size="17.4" xml:space="preserve"><tspan class="k">Repos:</tspan><tspan class="d" id="repos-dots"> .............................. </tspan><tspan class="v" id="repos" data-width="32">61</tspan></text>
 <text class="l" style="animation-delay:1.75s" x="20" y="1167.2" font-size="17.4" xml:space="preserve"><tspan class="k">Followers:</tspan><tspan class="d" id="followers-dots"> .......................... </tspan><tspan class="v" id="followers" data-width="28">25</tspan></text>
-<text class="l" style="animation-delay:1.80s" x="20" y="1190.8" font-size="17.4" xml:space="preserve"><tspan class="k">Contributions.Last.Year:</tspan><tspan class="d" id="contributions-dots"> ........... </tspan><tspan class="v" id="contributions" data-width="14">351</tspan></text>
+<text class="l" style="animation-delay:1.80s" x="20" y="1190.8" font-size="17.4" xml:space="preserve"><tspan class="k">Contributions.Last.Year:</tspan><tspan class="d" id="contributions-dots"> ........... </tspan><tspan class="v" id="contributions" data-width="14">352</tspan></text>
 </svg>
